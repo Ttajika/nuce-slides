@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l /Users/tomoyatajika/Documents/GitHub/nuce-slides/2026/*.html)"
+    ]
+  }
+}
